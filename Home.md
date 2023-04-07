@@ -7,4 +7,4 @@
 - [Find Countries](https://github.com/Gui-Ribs/GEODB-APi/wiki/Find-Countries)
 - [Find Places](https://github.com/Gui-Ribs/GEODB-APi/wiki/Find-Places)
 
-**Obs**: Lembrando é necessário possuir uma API KEY para usar os seus endpoints
+**Obs**: Lembrando, é necessário possuir uma API KEY para usar os seus endpoints
