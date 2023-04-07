@@ -1,6 +1,6 @@
 Link de acesso: https://wft-geo-db.p.rapidapi.com/v1/geo/places
 
-> Descrição: Encontre lugares, podendo ser específicos de acordo com os parâmetros passados.
+> Descrição: Encontre lugares (cidades, Distritos, etc), podendo ser específicos de acordo com os parâmetros passados.
 
 ## Parâmetros para consulta
 
@@ -96,3 +96,72 @@ Link de acesso: https://wft-geo-db.p.rapidapi.com/v1/geo/places
     <td>String</td>
 </tr>
 </table>
+
+**Resposta e tipos de dados**
+
+<div align="center">
+
+![resposta](https://imgur.com/6yjLg60.png)
+
+</div>
+
+## Dicionário de Dados
+
+<div align="center">
+
+<table width="100%">
+
+<tr>
+    <td>Dados</td>
+    <td>Descrição</td>
+    <td>Tipagem</td>
+</tr>
+<tr>
+    <td>id</td>
+    <td>Identificador da cidade</td>
+    <td>Int</td>
+</tr>
+<tr>
+    <td>wikiDataId</td>
+    <td>Identificador da Wiki</td>
+    <td>String</td>
+</tr>
+<tr>
+    <td>type</td>
+    <td>Tipo de região (Cidade)</td>
+    <td>String</td>
+</tr>
+<tr>
+    <td>name</td>
+    <td>Nome</td>
+    <td>String</td>
+</tr>
+<tr>
+    <td>country</td>
+    <td>Nome do país</td>
+    <td>String</td>
+</tr>
+<tr>
+    <td>countryCode</td>
+    <td>Identificador do País (Sigla) em que a cidade se encontra</td>
+    <td>String</td>
+</tr>
+<tr>
+    <td>regionCode</td>
+    <td>Identificador da Região</td>
+    <td>Int</td>
+</tr>
+<tr>
+    <td>Latitude</td>
+    <td>Retórico</td>
+    <td>Double</td>
+</tr>
+<tr>
+    <td>Longitude</td>
+    <td>Retórico</td>
+    <td>Double</td>
+</tr>
+<tr>
+</table>
+
+</div>
