@@ -109,7 +109,7 @@ Link de acesso: https://wft-geo-db.p.rapidapi.com/v1/geo/adminDivisions
 
 ## Dados e Tipos
 
-<table>
+<table width="100%">
 
 <tr>
     <td>Dados</td>
