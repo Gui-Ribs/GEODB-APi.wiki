@@ -6,3 +6,5 @@
 - Find cities
 - Find Countries
 - Find Places
+
+Obs: Lembrando é necessário possuir uma API KEY para usar os seus endpoints
