@@ -58,3 +58,37 @@ Link de acesso: https://wft-geo-db.p.rapidapi.com/v1/geo/countries
 </tr>
 </table>
 
+**Resposta e tipos de dados**
+
+<div align="center">
+
+![resposta](https://imgur.com/BHwr6AW.png)
+
+</div>
+
+## Dicionário de Dados
+
+<table width="100%">
+
+<tr>
+    <td>Dados</td>
+    <td>Tipagem</td>
+</tr>
+<tr>
+    <td>code</td>
+    <td>String</td>
+</tr>
+<tr>
+    <td>currencyCodes</td>
+    <td>String</td>
+</tr>
+<tr>
+    <td>Name</td>
+    <td>String</td>
+</tr>
+<tr>
+    <td>wikiDataId</td>
+    <td>String</td>
+</tr>
+<tr>
+</table>
