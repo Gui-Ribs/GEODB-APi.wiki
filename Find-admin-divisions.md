@@ -107,7 +107,9 @@ Link de acesso: https://wft-geo-db.p.rapidapi.com/v1/geo/adminDivisions
 
 </div>
 
-## Dados e Tipos
+## Dicionário de Dados
+
+<div align="center">
 
 <table width="100%">
 
@@ -163,3 +165,5 @@ Link de acesso: https://wft-geo-db.p.rapidapi.com/v1/geo/adminDivisions
 </tr>
 <tr>
 </table>
+
+</div>
