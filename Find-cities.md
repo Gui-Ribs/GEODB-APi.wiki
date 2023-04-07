@@ -167,7 +167,7 @@ Link de acesso: https://wft-geo-db.p.rapidapi.com/v1/geo/cities
 
 </div>
 
-## Outros métodos ajacentes do endpoint
+## Outros métodos adjacentes do endpoint
 
 **Find cities near city**: Encontre cidades próximas à cidade em questão. Senão, retornará os dados padrão.
 
