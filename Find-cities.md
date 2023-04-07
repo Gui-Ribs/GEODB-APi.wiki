@@ -166,3 +166,25 @@ Link de acesso: https://wft-geo-db.p.rapidapi.com/v1/geo/cities
 </table>
 
 </div>
+
+## Outros métodos ajacentes do endpoint
+
+**Find cities near city**: Encontre cidades próximas à cidade em questão. Senão, retornará os dados padrão.
+
+`cityId` String Obrigatório
+
+**Parâmetros de Consulta (Pesquisa)**
+
+Citados Anteriormente.
+
+**Find admin divisions near city**: Encontre divisões administrativas perto da cidade dada. Senão, retornará os dados padrão.
+
+`cityId` String Obrigatório
+
+**Parâmetros de Consulta (Pesquisa)**
+
+Citados Anteriormente.
+
+**Find admin divisions near city** && **Find places near city**
+
+Ambos utilizam como base o `cityId`. De tal modo, um porcura pela divisões na cidade e outro pelas regiões.
