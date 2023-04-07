@@ -101,4 +101,14 @@ Link de acesso: https://wft-geo-db.p.rapidapi.com/v1/geo/countries
 <tr>
 </table>
 
-</div>
+</div>`
+
+## Outros métodos ajacentes do endpoint
+
+**Get country details**: Pega número de rgiões específicas
+
+``countryId`` String
+
+**Parâmetros de Consulta (Pesquisa)**
+
+``asciiMode`` && ``languageCode``
