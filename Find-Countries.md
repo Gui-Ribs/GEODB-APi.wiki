@@ -103,7 +103,7 @@ Link de acesso: https://wft-geo-db.p.rapidapi.com/v1/geo/countries
 
 </div>`
 
-## Outros métodos ajacentes do endpoint
+## Outros métodos adjacentes do endpoint
 
 **Get country details**: Pega número de rgiões específicas
 
