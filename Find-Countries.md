@@ -68,27 +68,37 @@ Link de acesso: https://wft-geo-db.p.rapidapi.com/v1/geo/countries
 
 ## Dicionário de Dados
 
+
+<div align="center">
+
 <table width="100%">
 
 <tr>
     <td>Dados</td>
+    <td>Descrição</td>
     <td>Tipagem</td>
 </tr>
 <tr>
     <td>code</td>
+    <td>Códico do país</td>
     <td>String</td>
 </tr>
 <tr>
     <td>currencyCodes</td>
+    <td>Código das moedas</td>
     <td>String</td>
 </tr>
 <tr>
-    <td>Name</td>
+    <td>name</td>
+    <td>Nome do país</td>
     <td>String</td>
 </tr>
 <tr>
     <td>wikiDataId</td>
+    <td>Identificador da Wiki</td>
     <td>String</td>
 </tr>
 <tr>
 </table>
+
+</div>
