@@ -97,3 +97,63 @@ Link de acesso: https://wft-geo-db.p.rapidapi.com/v1/geo/adminDivisions
     <td>String</td>
 </tr>
 </table>
+
+
+**Resposta e tipos de dados**
+
+<div align="center">
+
+![resposta](https://imgur.com/GwWBQD9.png)
+
+</div>
+
+## Dados e Tipos
+
+<div align="center">
+
+<table>
+
+<tr>
+    <td>Dados</td>
+    <td>Tipagem</td>
+</tr>
+<tr>
+    <td>id</td>
+    <td>Int</td>
+</tr>
+<tr>
+    <td>wikiDataId</td>
+    <td>String</td>
+</tr>
+<tr>
+    <td>type</td>
+    <td>String</td>
+</tr>
+<tr>
+    <td>name</td>
+    <td>String</td>
+</tr>
+<tr>
+    <td>country</td>
+    <td>String</td>
+</tr>
+<tr>
+    <td>countryCode</td>
+    <td>String</td>
+</tr>
+<tr>
+    <td>regionCode</td>
+    <td>Int</td>
+</tr>
+<tr>
+    <td>Latitude</td>
+    <td>Double</td>
+</tr>
+<tr>
+    <td>Longitude</td>
+    <td>Double</td>
+</tr>
+<tr>
+</table>
+
+</div>
