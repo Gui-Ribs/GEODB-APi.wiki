@@ -1,4 +1,4 @@
-Link de acesso: https://wft-geo-db.p.rapidapi.com/v1 /geo/cities
+Link de acesso: https://wft-geo-db.p.rapidapi.com/v1/geo/cities
 
 > Descrição: Encontre cidades, filtrando de maneira opcional. Se nenhum parâmetro for passado, irá receber todos os dado.
 
@@ -95,4 +95,60 @@ Link de acesso: https://wft-geo-db.p.rapidapi.com/v1 /geo/cities
     <td>Se deve incluir quaisquer divisões marcadas como excluídas</td>
     <td>String</td>
 </tr>
+</table>
+
+**Resposta e tipos de dados**
+
+<div align="center">
+
+![resposta](https://imgur.com/Pq6LOoB.png)
+
+</div>
+
+## Dicionário de Dados
+
+
+<table width="100%">
+
+<tr>
+    <td>Dados</td>
+    <td>Tipagem</td>
+</tr>
+<tr>
+    <td>id</td>
+    <td>Int</td>
+</tr>
+<tr>
+    <td>wikiDataId</td>
+    <td>String</td>
+</tr>
+<tr>
+    <td>type</td>
+    <td>String</td>
+</tr>
+<tr>
+    <td>name</td>
+    <td>String</td>
+</tr>
+<tr>
+    <td>country</td>
+    <td>String</td>
+</tr>
+<tr>
+    <td>countryCode</td>
+    <td>String</td>
+</tr>
+<tr>
+    <td>regionCode</td>
+    <td>Int</td>
+</tr>
+<tr>
+    <td>Latitude</td>
+    <td>Double</td>
+</tr>
+<tr>
+    <td>Longitude</td>
+    <td>Double</td>
+</tr>
+<tr>
 </table>
