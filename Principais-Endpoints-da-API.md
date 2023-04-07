@@ -1,0 +1,4 @@
+- Find admin divisions
+- Find cities
+- Find Countries
+- Find Places
