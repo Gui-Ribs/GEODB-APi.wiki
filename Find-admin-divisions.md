@@ -113,42 +113,52 @@ Link de acesso: https://wft-geo-db.p.rapidapi.com/v1/geo/adminDivisions
 
 <tr>
     <td>Dados</td>
+    <td>Descrição</td>
     <td>Tipagem</td>
 </tr>
 <tr>
     <td>id</td>
+    <td>Identificador</td>
     <td>Int</td>
 </tr>
 <tr>
     <td>wikiDataId</td>
+    <td>Identificador da Wiki</td>
     <td>String</td>
 </tr>
 <tr>
     <td>type</td>
+    <td>Tipo de região</td>
     <td>String</td>
 </tr>
 <tr>
     <td>name</td>
+    <td>Nome</td>
     <td>String</td>
 </tr>
 <tr>
     <td>country</td>
+    <td>Nome do país</td>
     <td>String</td>
 </tr>
 <tr>
     <td>countryCode</td>
+    <td>Identificador do País (Sigla)</td>
     <td>String</td>
 </tr>
 <tr>
     <td>regionCode</td>
+    <td>Identificador da Região</td>
     <td>Int</td>
 </tr>
 <tr>
     <td>Latitude</td>
+    <td>Retórico</td>
     <td>Double</td>
 </tr>
 <tr>
     <td>Longitude</td>
+    <td>Retórico</td>
     <td>Double</td>
 </tr>
 <tr>
