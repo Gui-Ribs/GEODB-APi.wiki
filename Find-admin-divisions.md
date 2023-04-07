@@ -168,7 +168,7 @@ Link de acesso: https://wft-geo-db.p.rapidapi.com/v1/geo/adminDivisions
 
 </div>
 
-## Outros métodos ajacentes do endpoint
+## Outros métodos adjacentes do endpoint
 
 
 **Get admin division details**: Obtenha detalhes da divisão administrativa em questão, ao exemplo de coordenadas, população e elevação acíma do nível do mar;
