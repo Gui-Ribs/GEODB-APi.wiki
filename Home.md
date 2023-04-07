@@ -1,4 +1,3 @@
----
 ## Principais Endpoints da API
 
 > Endpoints com os seus métodos, atributos e dados
